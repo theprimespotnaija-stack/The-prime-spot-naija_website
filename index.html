@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Prime Spot Naija</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(orange, white);
+    color: navy;
+    text-align: center;
+    margin: 0;
+  }
+  header {
+    background-color: yellow;
+    color: white;
+    padding: 15px;
+  }
+  nav {
+    background-color: orange;
+    padding: 10px;
+  }
+  nav a {
+    color: navy;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .menu {
+    font-size: 30px;
+    cursor: pointer;
+  }
+  .hidden {
+    display: none;
+  }
+  .container {
+    padding: 20px;
+  }
+  input {
+    margin: 5px;
+    padding: 10px;
+    width: 200px;
+  }
+  button {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+</style>
+<script>
+function toggleMenu() {
+  var x = document.getElementById("navLinks");
+  if (x.classList.contains("hidden")) {
+    x.classList.remove("hidden");
+  } else {
+    x.classList.add("hidden");
+  }
+}
+</script>
+</head>
+<body>
+
+<header>
+  <h1>WELCOME TO THE PRIME SPOT NAIJA</h1>
+  <p>An Initiative by <strong>Prince Osibote Fernandes</strong></p>
+</header>
+
+<div class="menu" onclick="toggleMenu()">☰</div>
+
+<nav id="navLinks" class="hidden">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact</a>
+  <a href="registration.html">Registration</a>
+  <a href="vote.html">Vote</a>
+</nav>
+
+<div class="container">
+  <h2>Empowering Talented Youths</h2>
+  <p>The Prime Spot Nigeria is an initiative for young people talented in dramatic display, acting, music, dance, and spoken words.</p>
+  <p>Only 50 participants will be shortlisted for a 5-week competition, with disqualification based on audience votes.</p>
+  <p><a href="about.html">Click here for more details</a></p>
+
+  <h3>Sign Up</h3>
+  <form>
+    <input type="email" placeholder="Email"><br>
+    <input type="password" placeholder="Password"><br>
+    <button type="button" onclick="window.location.href='about.html'">Enter Website</button>
+  </form>
+</div>
+
+</body>
+</html>
+<nav id="navLinks" class="hidden">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - The Prime Spot Nigeria</title>
+<style>
+body {
+  background-color: white;
+  color: navy;
+  font-family: Arial;
+  text-align: center;
+}
+a { color: blue; }
+</style>
+</head>
+<body>
+<h1>About Us</h1>
+<p>We bring those who have a hidden talent to face the crowd and share their talent with us.</p>
+<p><a href="index.html">⬅ Back to Home</a></p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - The Prime Spot Nigeria</title>
+<style>
+body {
+  background-color: skyblue;
+  color: navy;
+  font-family: Arial;
+  text-align: center;
+}
+a { color: blue; }
+</style>
+</head>
+<body>
+<h1>Contact Us</h1>
+<p>Email: <strong>theprimespotnaija@gmail.com</strong></p>
+<p><a href="index.html">⬅ Back to Home</a></p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration - The Prime Spot Naija</title>
+<style>
+body {
+  background-color: white;
+  color: navy;
+  font-family: Arial;
+  padding: 20px;
+}
+h1 { color: blue; text-align: center; }
+a { color: blue; }
+button {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+</style>
+</head>
+<body>
+<h1>🎭 THE PRIME SPOT Naija Registration</h1>
+<p><strong>Click below to fill your registration details:</strong></p>
+
+<p><a href="personal-info.html">🧍 Personal Information</a></p>
+<p><a href="talent-info.html">🌟 Talent Information</a></p>
+<p><a href="media-uploads.html">📸 Media Uploads</a></p>
+<p><a href="additional-details.html">🧾 Additional Details & Payment</a></p>
+
+<p><a href="index.html">⬅ Back to Home</a></p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Information</title>
+<style>
+body { background-color: skyblue; font-family: Arial; color: navy; padding: 20px; }
+input, select { margin: 5px; padding: 8px; width: 90%; }
+</style>
+</head>
+<body>
+<h2>🧍 Personal Information</h2>
+<form>
+  <input type="text" placeholder="Full Name"><br>
+  <select>
+    <option>Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+  </select><br>
+  <input type="text" placeholder="Date of Birth / Age"><br>
+  <input type="text" placeholder="State of Origin / LGA"><br>
+  <input type="text" placeholder="Nationality"><br>
+  <input type="text" placeholder="Home Address"><br>
+  <input type="text" placeholder="Phone Number"><br>
+  <input type="email" placeholder="Email Address"><br>
+  <button type="button" onclick="window.location.href='talent-info.html'">Next ➡</button>
+</form>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Talent Information</title></head>
+<body style="font-family:Arial;background:skyblue;color:navy;padding:20px;">
+<h2>🌟 Talent Information</h2>
+<form action="reg_media.html">
+  <p>Type of Talent: <input type="text" required></p>
+ <select>
+   <option> Acting</option>
+   <option>Singing</option> 
+   <option>Dancing</option>
+   <option>Comedy</option>
+   <option>Modeling</option>
+ <option>spoken words</option>
+</select><br>
+  <p>Description: <textarea></textarea></p>
+  <p>How long have you been practicing? <input type="text"></p>
+  <p>Performed before? <select><option>Yes</option><option>No</option></select></p>
+  <p>Upload short video: <input type="file" accept="video/*"></p>
+  <p>Why join this Talent Hunt? <textarea></textarea></p>
+  <button type="submit">Next</button>
+</form>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Media Uploads</title></head>
+<body style="font-family:Arial;background:white;color:navy;padding:20px;">
+<h2>📸 Media Uploads</h2>
+<form action="reg_additional.html">
+  <p>Passport Photo: <input type="file" accept="image/*" required></p>
+  <p>Talent Video/Portfolio (optional): <input type="file" accept="video/*,image/*"></p>
+  <button type="submit">Next</button>
+</form>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Additional Details</title></head>
+<body style="font-family:Arial;background:skyblue;color:navy;padding:20px;">
+<h2>🧾 Additional Details</h2>
+<form action="index.html">
+  <p>Stage Name: <input type="text"></p>
+  <p>Social Media Handles: <input type="text"></p>
+  <p>Parent/Guardian (if under 13): <input type="text"></p>
+  <p>Parent Phone: <input type="tel"></p>
+  <p><input type="checkbox" required>
+ I agree to the terms and conditions</p>
+  <h3>💳 Payment Section</h3>
+  <p>Registration Fee: ₦5000</p>
+  <p>Payment Method: 
+    <select>
+      <option>Bank Transfer</option>
+      <option>Card</option>
+      <option>USSD</option>
+    </select>
+  </p>
+  <p>Bank Details:<br>9161412464 — Opay Microfinance Bank</p>
+  <p>Upload Proof of Payment: <input type="file" accept="image/*"></p>
+  <button type="submit">✅ Submit Registration</button>
+</form>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Vote - The Prime Spot Nigeria</title></head>
+<body style="font-family:Arial;background:white;color:navy;text-align:center;">
+<h1>Voting Page</h1>
+<p>Audience can vote here — ₦200 per vote.</p>
+<p>Payment: 9161412464 — Opay Microfinance Bank</p>
+<p>Upload Proof of Payment: <input type="file" accept="image/*"></p>
+<p>Note: Only admins can view total votes and voter details.</p>
+<a href="index.html" style="background:blue;color:white;padding:10px;border-radius:5px;text-decoration:none;">Back to Home</a>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Admin Dashboard</title></head>
+<body style="font-family:Arial;background:skyblue;color:navy;text-align:center;">
+<h1>Admin Only Area</h1>
+<p>Only admins can access voting totals and select winners.</p>
+<p>If you are selected, you will receive an email notification.</p>
+<p>The winner will go home with prizes and a free trip!</p>
+<a href="index.html" style="background:blue;color:white;padding:10px;border-radius:5px;text-decoration:none;">Back to Home</a>
+</body>
+</html>
